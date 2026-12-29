@@ -95,6 +95,22 @@ class PartyCompanyCreditLimit(ModelSQL, CompanyValueMixin):
             company = Company(company_id)
             return company.currency.digits
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.party:
+            parts.append(self.party.rec_name)
+        if self.company:
+            parts.append(self.company.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('party.rec_name', *clause[1:]),
+            ('company.rec_name', *clause[1:]),
+            ]
+
 
 class PartyCredit(Workflow, ModelSQL, ModelView):
     'Party Credit'
@@ -354,6 +370,14 @@ class PartyCreditAmount(ModelView, ModelSQL):
                 continue
             to_delete.append(record)
         super(PartyCreditAmount, cls).delete(to_delete)
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.date is not None:
+            parts.append(str(self.date))
+        if self.amount is not None:
+            parts.append(str(self.amount))
+        return ' — '.join(parts) or super().get_rec_name(name)
 
 
 class PartyRiskAnalysis(ModelSQL, ModelView):
