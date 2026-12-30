@@ -317,3 +317,107 @@ msgstr "Renovar"
 msgctxt "wizard_button:party.credit.renew,start,end:"
 msgid "Cancel"
 msgstr "Cancelar"
+
+msgctxt "field:party.credit,first_approved_credit_limit:"
+msgid "First Approved Credit Limit"
+msgstr "Primer límite de crédito aprobado"
+
+msgctxt "field:party.party,company_credit_limits:"
+msgid "Company Credit Limits"
+msgstr "Límites de crédito por empresa"
+
+msgctxt "field:party.party.company_credit_limit,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:party.party.company_credit_limit,company_credit_limit:"
+msgid "Company Credit Limit"
+msgstr "Límite de crédito de la empresa"
+
+msgctxt "field:party.party.company_credit_limit,credit_limit_digits:"
+msgid "Currency Digits"
+msgstr "Decimales de la moneda"
+
+msgctxt "field:party.party.company_credit_limit,party:"
+msgid "Party"
+msgstr "Tercero"
+
+msgctxt "field:party.risk.analysis,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:party.risk.analysis,currency:"
+msgid "Currency"
+msgstr "Moneda"
+
+msgctxt "field:party.risk.analysis,currency_digits:"
+msgid "Currency Digits"
+msgstr "Decimales de la moneda"
+
+msgctxt "field:party.risk.analysis,party_required:"
+msgid "Party Required"
+msgstr "Tercero obligatorio"
+
+msgctxt "model:ir.action,name:act_party_credit"
+msgid "Credit Limits"
+msgstr "Límite de crédito"
+
+msgctxt "model:ir.action,name:act_party_credit_limit1"
+msgid "Credit Limit"
+msgstr "Límite de crédito"
+
+msgctxt "model:ir.message,text:duplicate_party_credit"
+msgid ""
+"Existing credit limit \"%(duplicate)s\" overlaps with record \"%(current)s\""
+" that you are trying to approve."
+msgstr ""
+"El límite de crédito \"%(duplicate)s\" se solapa con el registro "
+"\"%(current)s\" que intenta aprobar."
+
+msgctxt "model:ir.model.button,string:party_credit_approve_button"
+msgid "Approve"
+msgstr "Aprobar"
+
+msgctxt "model:ir.model.button,string:party_credit_reject_button"
+msgid "Reject"
+msgstr "Rechazar"
+
+msgctxt "model:ir.model.button,string:party_credit_renew_button"
+msgid "Renew"
+msgstr "Renovar"
+
+msgctxt "model:ir.model.button,string:party_credit_request_button"
+msgid "Request"
+msgstr "Solicitar"
+
+msgctxt "model:ir.rule.group,name:rule_group_party_credit"
+msgid "Party Credit Rule"
+msgstr "Regla de crédito del tercero"
+
+msgctxt "model:ir.rule.group,name:rule_group_party_risk_analysis"
+msgid "Party Risk Analysis Rule"
+msgstr "Regla de análisis de riesgo del tercero"
+
+msgctxt "model:party.credit,string:"
+msgid "Party Credit"
+msgstr "Crédito del tercero"
+
+msgctxt "model:party.credit.amount,string:"
+msgid "Party Credit Amount"
+msgstr "Importe concedido para el tercero"
+
+msgctxt "model:party.credit.renew.start,string:"
+msgid "Party Credit Renew Start"
+msgstr "Asistente para duplicar créditos del tercero"
+
+msgctxt "model:party.party.company_credit_limit,name:"
+msgid "Party Company Credit Limit"
+msgstr "Límite de crédito del tercero por empresa"
+
+msgctxt "model:party.party.company_credit_limit,string:"
+msgid "Party Company Credit Limit"
+msgstr "Límite de crédito del tercero por empresa"
+
+msgctxt "model:party.risk.analysis,string:"
+msgid "Party Risk Analysis"
+msgstr "Análisis de riesgo del tercero"
