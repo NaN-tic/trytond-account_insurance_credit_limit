@@ -316,3 +316,107 @@ msgstr "Renova"
 msgctxt "wizard_button:party.credit.renew,start,end:"
 msgid "Cancel"
 msgstr "Cancel·lat"
+
+msgctxt "field:party.credit,first_approved_credit_limit:"
+msgid "First Approved Credit Limit"
+msgstr "Primer límit de crèdit aprovat"
+
+msgctxt "field:party.party,company_credit_limits:"
+msgid "Company Credit Limits"
+msgstr "Límits de crèdit per empresa"
+
+msgctxt "field:party.party.company_credit_limit,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:party.party.company_credit_limit,company_credit_limit:"
+msgid "Company Credit Limit"
+msgstr "Límit de crèdit de l’empresa"
+
+msgctxt "field:party.party.company_credit_limit,credit_limit_digits:"
+msgid "Currency Digits"
+msgstr "Decimals de la moneda"
+
+msgctxt "field:party.party.company_credit_limit,party:"
+msgid "Party"
+msgstr "Tercer"
+
+msgctxt "field:party.risk.analysis,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:party.risk.analysis,currency:"
+msgid "Currency"
+msgstr "Moneda"
+
+msgctxt "field:party.risk.analysis,currency_digits:"
+msgid "Currency Digits"
+msgstr "Decimals de la moneda"
+
+msgctxt "field:party.risk.analysis,party_required:"
+msgid "Party Required"
+msgstr "Tercer obligatori"
+
+msgctxt "model:ir.action,name:act_party_credit"
+msgid "Credit Limits"
+msgstr "Límit de crèdit"
+
+msgctxt "model:ir.action,name:act_party_credit_limit1"
+msgid "Credit Limit"
+msgstr "Límit de crèdit"
+
+msgctxt "model:ir.message,text:duplicate_party_credit"
+msgid ""
+"Existing credit limit \"%(duplicate)s\" overlaps with record \"%(current)s\""
+" that you are trying to approve."
+msgstr ""
+"El límit de crèdit \"%(duplicate)s\" se solapa amb el registre "
+"\"%(current)s\" que intentes aprovar."
+
+msgctxt "model:ir.model.button,string:party_credit_approve_button"
+msgid "Approve"
+msgstr "Aprova"
+
+msgctxt "model:ir.model.button,string:party_credit_reject_button"
+msgid "Reject"
+msgstr "Rebutja"
+
+msgctxt "model:ir.model.button,string:party_credit_renew_button"
+msgid "Renew"
+msgstr "Renova"
+
+msgctxt "model:ir.model.button,string:party_credit_request_button"
+msgid "Request"
+msgstr "Sol·licita"
+
+msgctxt "model:ir.rule.group,name:rule_group_party_credit"
+msgid "Party Credit Rule"
+msgstr "Regla de crèdit del tercer"
+
+msgctxt "model:ir.rule.group,name:rule_group_party_risk_analysis"
+msgid "Party Risk Analysis Rule"
+msgstr "Regla d'anàlisi de risc del tercer"
+
+msgctxt "model:party.credit,string:"
+msgid "Party Credit"
+msgstr "Crèdit del tercer"
+
+msgctxt "model:party.credit.amount,string:"
+msgid "Party Credit Amount"
+msgstr "Import concedit"
+
+msgctxt "model:party.credit.renew.start,string:"
+msgid "Party Credit Renew Start"
+msgstr "Assistent per duplicar crèdits del tercer"
+
+msgctxt "model:party.party.company_credit_limit,name:"
+msgid "Party Company Credit Limit"
+msgstr "Límit de crèdit del tercer per empresa"
+
+msgctxt "model:party.party.company_credit_limit,string:"
+msgid "Party Company Credit Limit"
+msgstr "Límit de crèdit del tercer per empresa"
+
+msgctxt "model:party.risk.analysis,string:"
+msgid "Party Risk Analysis"
+msgstr "Anàlisi de risc del tercer"
